@@ -1,0 +1,30 @@
+{
+  "rules": {
+    ".read": false,
+    ".write": false,
+    "rooms": {
+      "$code": {
+        ".read": "$code.matches(/^[0-9]{4}$/)",
+        ".write": "$code.matches(/^[0-9]{4}$/)",
+        ".validate": "newData.hasChildren(['v', 'host', 'state', 'created'])",
+        "v": { ".validate": "newData.isNumber()" },
+        "host": { ".validate": "newData.isString() && newData.val().length <= 40" },
+        "guest": { ".validate": "newData.isString() && newData.val().length <= 40" },
+        "hostWhite": { ".validate": "newData.isBoolean()" },
+        "state": { ".validate": "newData.val() == 'waiting' || newData.val() == 'playing' || newData.val() == 'over'" },
+        "created": { ".validate": "newData.isNumber() && newData.val() <= now" },
+        "limit": { ".validate": "newData.isNumber() && newData.val() >= 0 && newData.val() <= 10800" },
+        "inc": { ".validate": "newData.isNumber() && newData.val() >= 0 && newData.val() <= 180" },
+        "moves": { ".validate": "newData.isString() && newData.val().length <= 3000" },
+        "wms": { ".validate": "newData.isNumber()" },
+        "bms": { ".validate": "newData.isNumber()" },
+        "offer": { ".validate": "newData.isString() && newData.val().length <= 20" },
+        "result": { ".validate": "newData.isString() && newData.val().length <= 60" },
+        "seen": {
+          "$side": { ".validate": "($side == 'w' || $side == 'b') && newData.isNumber()" }
+        },
+        "$other": { ".validate": false }
+      }
+    }
+  }
+}

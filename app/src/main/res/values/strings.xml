@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Castlora</string>
+    <color name="icon_background">#FF0B1F4D</color>
+    <!-- Light app theme -->
+    <style name="AppTheme" parent="@android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:statusBarColor">#FFFFFFFF</item>
+        <item name="android:navigationBarColor">#FFFFFFFF</item>
+        <item name="android:windowBackground">@android:color/white</item>
+        <item name="android:colorAccent">#FF1B5E20</item>
+    </style>
+    <!-- Dark app theme, the default: navy and gold, the Castlora colours -->
+    <style name="AppTheme.Dark" parent="@android:style/Theme.Material.NoActionBar">
+        <item name="android:statusBarColor">#FF0E1424</item>
+        <item name="android:navigationBarColor">#FF161D30</item>
+        <item name="android:windowBackground">@color/dark_background</item>
+        <item name="android:colorAccent">#FFFFD400</item>
+        <item name="android:colorBackground">#FF0E1424</item>
+    </style>
+    <!-- High contrast app theme for low vision: black, white and yellow -->
+    <style name="AppTheme.Contrast" parent="@android:style/Theme.Material.NoActionBar">
+        <item name="android:statusBarColor">#FF000000</item>
+        <item name="android:navigationBarColor">#FF000000</item>
+        <item name="android:windowBackground">@android:color/black</item>
+        <item name="android:colorAccent">#FFFFFF00</item>
+        <item name="android:colorBackground">#FF000000</item>
+        <item name="android:textColorPrimary">#FFFFFFFF</item>
+        <item name="android:textColorSecondary">#FFFFFFFF</item>
+    </style>
+    <color name="dark_background">#FF0E1424</color>
+</resources>
