@@ -12,7 +12,9 @@ Castlora uses the Stockfish 19 chess engine (GNU GPL version 3), so Castlora is 
 ## Releasing a new version
 1. Raise the version in `build.sh`, `app/build.gradle` and `MainActivity.VERSION`.
 2. Add `release-notes/vX.Y.Z.md`.
-3. Push a tag `vX.Y.Z`. The Release workflow builds and signs `Castlora.apk` and publishes the release; installed apps then offer the update.
+3. On GitHub, publish a release with the tag `vX.Y.Z` and the notes. The Release workflow then builds and signs
+   `Castlora.apk` from that tag and attaches it, with the source code, to the release (about 5 minutes).
+   Installed apps then offer the update.
 
 ---
 
