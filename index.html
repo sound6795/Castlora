@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Castlora: accessible chess</title>
+<meta name="description" content="Castlora is a free Android chess app for blind and low vision players. Accessibility first, conquer next!">
+<meta property="og:title" content="Castlora: accessible chess">
+<meta property="og:description" content="A free Android chess app for blind and low vision players, made for TalkBack and voice.">
+<style>
+  :root { --bg: #0E1424; --panel: #161D30; --text: #F4F4F4; --soft: #DADDE5; --gold: #FFD400; --line: #2E3852; }
+  @media (prefers-contrast: more) { :root { --bg: #000; --panel: #000; --text: #fff; --soft: #fff; --gold: #ff0; --line: #ff0; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 1.2rem/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 46rem; margin: 0 auto; padding: 2rem 1rem 4rem; }
+  header { text-align: center; padding: 1.5rem 0 1rem; }
+  header svg { width: 7rem; height: 7rem; }
+  h1 { font-size: 3rem; line-height: 1.1; margin: 0.5rem 0 0; color: var(--gold); letter-spacing: 0.02em; }
+  .tagline { font-size: 1.5rem; margin: 0.5rem 0 0; }
+  h2 { color: var(--gold); font-size: 1.6rem; margin: 2.5rem 0 0.75rem; }
+  p, li { color: var(--soft); }
+  a { color: var(--gold); }
+  a:focus-visible, .download:focus-visible { outline: 4px solid var(--text); outline-offset: 4px; }
+  .download { display: block; text-align: center; margin: 2rem auto 0.5rem; padding: 1.25rem 1rem; max-width: 30rem;
+    background: var(--gold); color: #0E1424; font-size: 1.5rem; font-weight: 700; text-decoration: none; border-radius: 0.75rem;
+    border: 3px solid var(--gold); }
+  .download:hover { background: #fff3a8; }
+  .small { text-align: center; font-size: 1rem; }
+  ol, ul { padding-left: 1.5rem; }
+  li { margin: 0.4rem 0; }
+  section { background: var(--panel); border: 1px solid var(--line); border-radius: 0.75rem; padding: 0.25rem 1.25rem 1rem; margin-top: 1.5rem; }
+  footer { margin-top: 3rem; font-size: 1rem; color: var(--soft); text-align: center; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <svg viewBox="0 0 100 100" aria-hidden="true">
+      <circle cx="50" cy="50" r="50" fill="#0B1F4D"/>
+      <path fill="#FFD400" d="M30 81h40v-6h-4l-2-4-1-23 4-4V28h-6v6h-6v-6h-6v6h-6v-6h-6v16l4 4-1 23-2 4h-4z"/>
+      <rect x="45.5" y="58" width="9" height="12" rx="4.5" fill="#0B1F4D"/>
+    </svg>
+    <h1>Castlora</h1>
+    <p class="tagline">Accessibility first, conquer next!</p>
+  </header>
+
+  <p>Castlora is a free chess app for Android, made for blind and low vision players. Every square is read by TalkBack, and you can play every move with your voice.</p>
+
+  <a class="download" href="https://github.com/sound6795/castlora/releases/latest/download/Castlora.apk">Download Castlora for Android</a>
+  <p class="small">Free. Android 8 or later. About 80 megabytes. After you install it once, Castlora updates itself.</p>
+
+  <section aria-labelledby="install">
+    <h2 id="install">How to install</h2>
+    <ol>
+      <li>Activate the Download link above. The file Castlora.apk downloads to your phone.</li>
+      <li>Open the downloaded file, from the notification or your Downloads folder.</li>
+      <li>If Android says installing from this source is blocked, open Settings from that message, turn on Allow from this source, then press Back.</li>
+      <li>Choose Install, then Open.</li>
+      <li>The first time you press Record in a game, allow the microphone.</li>
+    </ol>
+    <p>If an older Castlora or Voice Chess app is on the phone, you can uninstall it after installing this one.</p>
+  </section>
+
+  <section aria-labelledby="features">
+    <h2 id="features">What you can do</h2>
+    <ul>
+      <li>Play bots and the computer, with Stockfish 19 at eight levels.</li>
+      <li>Play a friend on another phone with a 4-digit room code. No account is needed.</li>
+      <li>Play online with a free Lichess account, rated or casual.</li>
+      <li>Solve 300 puzzles: mate in 1 to 4, middlegame tactics and endgames.</li>
+      <li>Review your games: every move is tagged as book, best, good, mistake or blunder.</li>
+      <li>Say moves like "knight fox 3" or "bishop chennai 4".</li>
+      <li>Use dark, light or high contrast themes, large pieces and clear move dots.</li>
+    </ul>
+  </section>
+
+  <section aria-labelledby="free">
+    <h2 id="free">Free and open source</h2>
+    <p>Castlora uses the Stockfish 19 chess engine, which is free software under the GNU General Public License version 3, so Castlora is too. The source code is attached to every <a href="https://github.com/sound6795/castlora/releases">release on GitHub</a>.</p>
+  </section>
+
+  <footer>
+    <p>Castlora, accessible chess for everyone.</p>
+  </footer>
+</main>
+</body>
+</html>
